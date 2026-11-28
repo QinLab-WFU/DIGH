@@ -1,2 +1,1 @@
-# DIGH
-The complete source code of DIGH will be published following the acceptance of the associated manuscript.
+The complete source code of this work will be published following the acceptance of the associated manuscript.
